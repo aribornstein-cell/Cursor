@@ -1,0 +1,10 @@
+# Inbound SMS Copilot — Pipeline Test Log
+
+Each line below records a successful end-to-end test of the
+Sendblue SMS → Zapier → Cursor Background Agent → GitHub pipeline.
+
+## Runs
+
+- 2026-04-24T19:53Z — branch `cursor/inbound-sms-copilot-setup-ae71`
+  - Trigger: inbound SMS "test inbound from sms copilot setup"
+  - Result: agent received task, wrote this log, committed, pushed, opened PR.
